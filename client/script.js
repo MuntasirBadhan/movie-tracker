@@ -300,7 +300,7 @@ async function handleDelete(id) {
     else alert(json.message || 'Failed to delete movie.');
   } catch (err) {
     console.error('handleDelete error:', err);
-    alert('Network error. Is the server running?Please try again later.');
+    alert('Network error. Is the server running?Are you sure?Please try again later.');
   } finally {
     hideLoader();
   }
